@@ -78,9 +78,13 @@ body{min-height:100vh;display:flex;flex-direction:column}main{width:100%;flex:1}
 .project-grid .project:not(:has(.project-media)){padding:23px;border:1px solid var(--line)}
 @media(max-width:720px){.research-feature,.project-feature{grid-template-columns:1fr}.featured-result{border-left:0;border-top:1px solid var(--line);padding:20px 0 0}}
 
-.project-archive{max-width:950px}
-.project-archive ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
-.project-archive li{display:grid;grid-template-columns:minmax(140px,1fr) minmax(0,3fr);gap:10px 24px;padding:12px 0;border-bottom:1px solid var(--line)}
-.project-archive li span{color:var(--muted)}
-.project-archive a{text-decoration:underline;text-underline-offset:3px}
-@media(max-width:530px){.project-archive li{grid-template-columns:1fr;gap:3px}}
+/* Keep archived work as a compact, scannable list. */
+.project-archive{max-width:1050px}
+.archive-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.archive-list li{display:grid;grid-template-columns:minmax(140px,1fr) minmax(0,2.1fr) minmax(165px,1fr);gap:8px 24px;align-items:baseline;padding:16px 0;border-bottom:1px solid var(--line)}
+.archive-name h3{font-size:1rem;line-height:1.35;margin:0}
+.archive-name p{font-size:.78rem;color:var(--muted);margin:3px 0 0}
+.archive-description{margin:0;color:var(--muted);line-height:1.5}
+.archive-links{display:flex;justify-content:flex-end;flex-wrap:wrap;gap:3px 12px}
+.archive-links a{color:var(--accent-ink);font-size:.85rem;font-weight:600;line-height:1.5;display:inline-block;padding:4px 0;text-decoration:underline;text-underline-offset:.22em}
+@media(max-width:650px){.archive-list li{grid-template-columns:minmax(0,1fr);gap:6px;padding:14px 0}.archive-links{justify-content:flex-start}}
