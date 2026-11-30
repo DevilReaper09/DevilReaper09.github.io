@@ -4,7 +4,7 @@ Personal website: research, engineering, photography, running, and HYROX.
 
 ## Updating the site
 
-- Edit `content.js` for portfolio text, projects, experience, and media paths.
+- Edit `content.js` for shared portfolio text, experience, and media paths. Update the current project entries directly in `projects.html`.
 - Each section has its own HTML page.
 - Add photos and videos under `media/`; use relative paths in `content.js`.
 - `styles.css` contains the three visual themes; `app.js` renders shared content.
