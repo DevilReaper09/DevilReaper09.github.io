@@ -1,30 +1,19 @@
 <!doctype html>
-<html lang="en" data-theme="lab"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Current robotics projects by Anant Rastogi: the mem-ros SDK and a fixed-budget robot-memory ablation."><meta name="theme-color" content="#183d88"><title>Projects | Anant Rastogi</title><link rel="stylesheet" href="styles.css"><script>try{document.documentElement.dataset.theme=localStorage.getItem('portfolio-theme')||'lab'}catch(e){}</script></head><body><a class="skip" href="#main">Skip to content</a><header class="masthead"><a class="wordmark" href="index.html">Anant Rastogi<span>Research & engineering</span></a><button id="menu-toggle" aria-expanded="false" aria-controls="navigation">Menu <span>+</span></button><nav id="navigation" aria-label="Main navigation"><a href="index.html">Intro</a><a href="research.html">Research</a><a href="projects.html" aria-current="page" class="active">Projects</a><a href="experience.html">Experience</a><a href="education.html">Education</a><a href="about.html">Personal</a><a href="contact.html">Contact</a></nav></header><div class="theme-toolbar"><label for="theme-select">Visual theme</label><select id="theme-select"><option value="lab">Research lab</option><option value="graphite">Graphite</option><option value="editorial">Editorial</option></select><span>Choose a view</span></div><main id="main"><section id="projects" class="section">
+<html lang="en" data-theme="lab"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Engineering projects by Anant Rastogi, featuring the mem-ros robotics SDK."><meta name="theme-color" content="#183d88"><title>Projects | Anant Rastogi</title><link rel="stylesheet" href="styles.css"><script>try{document.documentElement.dataset.theme=localStorage.getItem('portfolio-theme')||'lab'}catch(e){}</script></head><body><a class="skip" href="#main">Skip to content</a><header class="masthead"><a class="wordmark" href="index.html">Anant Rastogi<span>Research & engineering</span></a><button id="menu-toggle" aria-expanded="false" aria-controls="navigation">Menu <span>+</span></button><nav id="navigation" aria-label="Main navigation"><a href="index.html">Intro</a><a href="research.html">Research</a><a href="projects.html" aria-current="page" class="active">Projects</a><a href="experience.html">Experience</a><a href="education.html">Education</a><a href="about.html">Personal</a><a href="contact.html">Contact</a></nav></header><div class="theme-toolbar"><label for="theme-select">Visual theme</label><select id="theme-select"><option value="lab">Research lab</option><option value="graphite">Graphite</option><option value="editorial">Editorial</option></select><span>Choose a view</span></div><main id="main"><section id="projects" class="section">
   <div class="section-head">
     <div><p class="eyebrow">02 / Current work</p><h1>Projects</h1></div>
-    <p class="section-note">Tools I’m building for robot memory, and experiments that show how I use them.</p>
+    <p class="section-note">Tools and systems I’ve built, starting with an open-source SDK for robot memory.</p>
   </div>
   <article class="featured-card project-feature" id="mem-ros" aria-labelledby="mem-ros-title">
     <div>
       <p class="eyebrow">Open-source robotics tool</p>
       <h2 id="mem-ros-title">mem-ros</h2>
       <p>A ROS 2 memory SDK for recording sensor streams and retrieving past observations from a robot policy. Developers can plug in their own event detection, retrieval, and consolidation logic.</p>
-      <p>I used it to replay the frame-memory ablation from the retained images and reproduce the recorded decisions.</p>
+      <p>See how I used it in the <a class="text-link" href="research.html#frame-memory">robot-memory study</a>.</p>
     </div>
     <div class="featured-result">
       <a class="button" href="https://github.com/DevilReaper09/mem-ros">View SDK on GitHub <span aria-hidden="true">↗</span></a>
       <a class="text-link" href="https://github.com/DevilReaper09/mem-ros#quick-start">Quick start <span aria-hidden="true">↗</span></a>
-    </div>
-  </article>
-  <article class="featured-card project-feature" id="frame-memory-project" aria-labelledby="frame-memory-project-title">
-    <div>
-      <p class="eyebrow">Research artifact</p>
-      <h2 id="frame-memory-project-title">Frame-memory ablation</h2>
-      <p>A controlled comparison of which frames to retain under eight- and sixteen-frame budgets, using 921 simulated RoboMME episodes. The repository includes illustrated task walkthroughs and scripts to verify the published tables.</p>
-    </div>
-    <div class="featured-result">
-      <a class="button" href="research.html#frame-memory">Read the study summary <span aria-hidden="true">→</span></a>
-      <a class="text-link" href="https://github.com/DevilReaper09/frame-memory-ablation#what-the-robomme-tasks-test">See the task walkthrough <span aria-hidden="true">↗</span></a>
     </div>
   </article>
   <section class="project-archive" aria-labelledby="earlier-projects">
