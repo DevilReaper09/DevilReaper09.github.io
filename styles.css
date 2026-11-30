@@ -63,3 +63,17 @@ body{min-height:100vh;display:flex;flex-direction:column}main{width:100%;flex:1}
 .experience-work li::marker{color:var(--accent-ink)}
 @media(max-width:720px){.experience-timeline{--date-width:116px;--timeline-gap:30px}.experience-summary{padding:18px;gap:12px}.experience-title{font-size:18px}.experience-work{padding:17px 18px 20px}.experience-years{font-size:13px}.experience-period{font-size:10px}}
 @media(max-width:500px){.experience-timeline{--date-width:78px;--timeline-gap:22px}.experience-date{padding-top:14px}.experience-years{font-size:11px;letter-spacing:-.4px;padding:5px 4px}.experience-period{font-size:9px;line-height:1.65}.experience-summary{padding:16px 12px;gap:8px;align-items:flex-start}.experience-title{font-size:16px;letter-spacing:-.3px}.experience-company{font-size:11px}.experience-toggle{flex-basis:18px;width:18px;height:20px}.experience-toggle:before,.experience-toggle:after{left:2px}.experience-work{padding:14px 12px 17px;font-size:13px}.experience-work ul{padding-left:16px}.experience-group+.experience-group{margin-top:34px}}
+
+/* Selected work: keep the evidence and its links together. */
+.featured-card{min-width:0;padding:clamp(23px,4vw,48px);border:1px solid var(--line);border-top:3px solid var(--accent-ink);background:var(--surface)}
+.featured-card .eyebrow{margin-bottom:14px;color:var(--accent-ink)}
+.featured-card h2{font-size:clamp(29px,4vw,48px);margin-bottom:14px}
+.featured-card p:not(.eyebrow):not(.result-number){color:var(--muted);max-width:66ch;margin-bottom:14px}
+.featured-card .text-link{border-color:var(--accent-ink);align-self:flex-start}
+.research-feature,.project-feature{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:clamp(18px,4vw,56px);margin-bottom:40px}
+.featured-result{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:10px;border-left:1px solid var(--line);padding-left:clamp(14px,3vw,34px)}
+.featured-result p,.featured-result .eyebrow{margin:0}
+.featured-result .result-number{color:var(--accent-ink);font-size:clamp(27px,4vw,49px);font-weight:600;letter-spacing:-.045em;line-height:1}
+.more-projects{margin-bottom:25px}
+.project-grid .project:not(:has(.project-media)){padding:23px;border:1px solid var(--line)}
+@media(max-width:720px){.research-feature,.project-feature{grid-template-columns:1fr}.featured-result{border-left:0;border-top:1px solid var(--line);padding:20px 0 0}}

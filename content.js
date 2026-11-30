@@ -1,9 +1,9 @@
 // Portfolio copy. Edit this file to update text, project details, and media.
 // Media paths are relative to index.html. Leave empty to retain a reserved media space.
 window.PORTFOLIO = {
-  intro: "I’m a computer systems engineer interested in how embodied agents retain and use experience under limited memory and computation. My work connects robot learning, controlled experimentation, and the embedded systems that make intelligent behavior possible.",
+  intro: "I work on embedded firmware and study what robots should remember when storage and compute are limited. I build tools to test how different memory choices affect what a robot can infer from past observations.",
   areas: ["Robot memory", "Embodied intelligence", "Embedded systems"],
-  researchNote: "My research asks what an agent should remember, how that memory should be represented, and how to test whether it genuinely improves behavior.",
+  researchNote: "I use controlled experiments to study what robots should save, how they should update it, and when those choices change the outcome.",
   portrait: "",
   research: [
     { title: "Update rules under limited memory", status: "Ongoing ablation · Not published", description: "An exploratory comparison of existing state-update, history-retention and compression rules in a simulated three-slot tracking task, across retained-state budgets and event counts.", detail: "Shared supervised visual estimates and a fixed terminal decoder isolate update-rule choices. Visual data are reused; symbolic stress tests are separate. Retained bytes exclude model weights and workspace, and results are not real-robot performance or external peer review." },
