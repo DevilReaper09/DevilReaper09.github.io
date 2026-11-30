@@ -21,51 +21,76 @@ window.PORTFOLIO = {
       category: "industry", years: "2024–Now", date: "August 2024–Present", current: true,
       role: "Firmware Design Engineer", org: "Privoro LLC · Phoenix, AZ",
       bullets: [
-        "Develop embedded firmware in C and Zephyr, from implementation and hardware bring-up through automated verification and release.",
-        "Build Python hardware-in-the-loop tests and GitHub Actions workflows.",
-        "Work on secure communications and firmware updates.",
-        "Contribute to power and thermal controls."
+        "Develop and verify production firmware for mobile security and secure communications products in C, Zephyr RTOS, and embedded Linux (Yocto), from hardware bring-up through release.",
+        "Built a Python hardware-in-the-loop test platform using pytest, Pexpect, and Flask. It schedules tests, manages serial and Ethernet connections, and reconnects automatically when a device drops offline.",
+        "Replaced manual serial-console checks with reusable tests for charging, communications, peripherals, and compliance scenarios.",
+        "Implemented configuration-driven state machines, Bluetooth Low Energy proximity and telemetry, persistent clock settings, and temperature-based charging protection.",
+        "Worked on interprocessor messaging and staged over-the-air firmware updates, including automated verification of transfer integrity.",
+        "Developed on-device cryptographic self-tests and validation vectors, and supported security certification testing.",
+        "Set up self-hosted GitHub Actions runners and reusable flashing workflows so firmware pull requests can run tests on physical devices.",
+        "Built camera-based LED checks with automatic calibration, using brightness thresholds, K-means clustering, and contour detection. Collected separate recordings to evaluate the checks."
       ]
     },
     {
       category: "industry", years: "2023", date: "May–December 2023",
       role: "GNSS Engineer Intern", org: "Hemisphere GNSS · Scottsdale, AZ",
       bullets: [
-        "Migrated GNSS receiver firmware in C/C++ and ARM assembly to ARM Compiler 6 and GCC.",
-        "Added mutex protection to shared data across six concurrent threads."
+        "Migrated GNSS receiver firmware from ARM Compiler 5 to ARM Compiler 6 and GCC.",
+        "Ported C/C++ and ARM assembly code to keep the firmware compatible with both toolchains.",
+        "Added mutex protection around critical sections that shared data across six threads.",
+        "Studied GNSS positioning and satellite-based localization while working on production receiver firmware."
       ]
     },
     {
       category: "industry", years: "2023", date: "January–April 2023",
       role: "Full Stack Developer", org: "247ERICPOINTCOM · Remote / Cape Town",
       bullets: [
-        "Collaborated on Mathema Contest, a mathematics quiz platform.",
-        "Built PHP and JavaScript frontend functionality and MySQL data structures for quizzes, user management, and results."
+        "Helped build Mathema Contest, a web-based math quiz platform for high-school students, using PHP, JavaScript, and MySQL.",
+        "Implemented timed quizzes and automatic scoring.",
+        "Worked on user management, results displays, and progress tracking.",
+        "Contributed to the data model for quizzes, results, and a question bank of more than 1,000 math problems.",
+        "Collaborated remotely on the front end and database with the development team."
       ]
     },
     {
-      category: "campus", years: "2021–2024", date: "August 2021–May 2023; January–May 2024",
+      category: "campus", years: "2022–2024", date: "June–December 2022; January–May 2024",
       role: "Undergraduate Teaching Assistant", org: "Ira A. Fulton Schools of Engineering · Arizona State University",
       bullets: [
-        "Supported programming, computer organization, and assembly courses.",
-        "Assisted instruction in embedded microprocessor systems and circuits.",
-        "Supported Grand Challenges for Engineering courses."
+        "Supported courses in programming, computer organization and assembly (CSE 230), and embedded microprocessor systems (CSE 325).",
+        "Also supported circuits and Grand Challenges for Engineering coursework.",
+        "Helped approximately 150 engineering students per semester with course concepts, debugging, and problem solving."
       ]
     },
     {
       category: "campus", years: "2022–2024", date: "January 2022–May 2024",
       role: "Treasurer · Student leadership", org: "Bridges International · Tempe, AZ",
       bullets: [
-        "Managed event finances and funding requests.",
-        "Supported club activities and supplies."
+        "Managed event finances and prepared funding requests.",
+        "Coordinated supplies for club activities."
       ]
     },
     {
       category: "campus", years: "2022–2023", date: "October 2022–May 2023",
       role: "Lead Tutor", org: "University Academic Success Programs · Arizona State University",
       bullets: [
-        "Helped students work through technical material.",
-        "Supported collaborative review sessions."
+        "Conducted more than 50 review sessions.",
+        "Worked with a team of eight tutors to support students working through technical course material."
+      ]
+    },
+    {
+      category: "campus", years: "2021–2022", date: "August 2021–October 2022",
+      role: "Instructional Aide", org: "College of Liberal Arts and Sciences · Arizona State University",
+      bullets: [
+        "Provided mathematics guidance to approximately 150 students.",
+        "Led a cohort of 30 students through their coursework."
+      ]
+    },
+    {
+      category: "campus", years: "2021", date: "August–December 2021",
+      role: "Student Leader & Undergraduate Teaching Assistant", org: "Grand Challenges Scholars Program · Arizona State University",
+      bullets: [
+        "Supported a class of approximately 40 students.",
+        "Assisted with outreach, program communications, and events."
       ]
     }
   ],
