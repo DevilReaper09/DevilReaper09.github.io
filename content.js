@@ -46,11 +46,11 @@ window.PORTFOLIO = {
       ]
     },
     {
-      category: "campus", years: "2022–2024", date: "June–December 2022; January–May 2024",
+      category: "campus", years: "2021–2024", date: "Selected terms, Fall 2021–Spring 2024",
       role: "Undergraduate Teaching Assistant", org: "Ira A. Fulton Schools of Engineering · Arizona State University",
       bullets: [
-        "Supported courses in programming, computer organization and assembly (CSE 230), and embedded microprocessor systems (CSE 325).",
-        "Also supported circuits and Grand Challenges for Engineering coursework.",
+        "Supported Principles of Programming (CSE 110), Computer Organization and Assembly Language Programming (CSE 230), and Embedded Microprocessor Systems (CSE 325).",
+        "Also assisted with Circuits I (EEE 202) and Perspectives on Grand Challenges for Engineering (FSE 150).",
         "Helped approximately 150 engineering students per semester with course concepts, debugging, and problem solving."
       ]
     },
